@@ -1,0 +1,50 @@
+/* Make sure the page can fill the viewport */
+html, body { height: 100%; }
+
+/* Page-specific styles */
+body.reset-page {
+    font-family: Arial, sans-serif;
+    background: #FF292C !important;   /* beats any earlier global background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;                 /* more robust than height:100vh when other styles exist */
+    margin: 0;
+}
+
+/* Form */
+body.reset-page .form-container {
+    background: #C6C6C6;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    width: 320px;
+    text-align: center;
+}
+
+body.reset-page h2 {
+    margin-bottom: 20px;
+    color: white;
+}
+
+body.reset-page input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+body.reset-page button {
+    width: 100%;
+    padding: 10px;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+body.reset-page button:hover {
+    background: #45a049;
+}
